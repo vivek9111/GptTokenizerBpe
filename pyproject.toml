@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpt-tokenizer-bpe"
+version = "0.1.0"
+description = "A from-scratch GPT-2 style Byte Pair Encoding (BPE) tokenizer"
+requires-python = ">=3.9"
+dependencies = [
+    "pyyaml",
+    "regex",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+include = ["tokenizer*"]
